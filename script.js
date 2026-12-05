@@ -41,7 +41,7 @@ const members = [
     {
         name: "Mạch Chấn Huy",
         image: "images/member-1.jpg",               // <-- THAY ẢNH ĐẠI DIỆN THÀNH VIÊN 1
-        nickname: "Bò 1",
+        nickname: "Bò trưởng",
         role: "Nhóm trưởng",
         studentId: "26127174",
         introduction: "[MẪU - Giới thiệu bản thân thành viên 1: Tính cách, định hướng cá nhân hoặc câu nói cửa miệng.]",
